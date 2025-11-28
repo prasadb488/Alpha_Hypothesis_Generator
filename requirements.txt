@@ -1,0 +1,10 @@
+pandas
+numpy
+pyarrow
+requests
+google-generativeai
+python-dateutil
+backtesting
+ruamel.yaml
+pytest
+python-dotenv

@@ -1,0 +1,10 @@
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+llm:
+  provider: openai
+  model: gpt-4o
+  # Do NOT store keys here; set via environment variable OPENAI_API_KEY
+backtest:
+  initial_cash: 100000
+  commission: 0.0005

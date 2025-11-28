@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data
+data/
+outputs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# API keys and secrets
+.env
+*.key
+*.pem
+
+# Data ingestion scripts (contain API keys)
+src/data_ingestion/load_newsapi.py
+src/data_ingestion/load_tiingo.py
+src/data_ingestion/load_macrocal.py
